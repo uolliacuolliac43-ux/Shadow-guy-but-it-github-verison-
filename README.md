@@ -1,0 +1,1 @@
+Completely rewritten from the ground up! Advanced Shadow Guy transforms the classic background figure into an intelligent, dynamic threat. He actively hunts you using sound, movement, and environmental cues. Stay quiet, or he will find you.
